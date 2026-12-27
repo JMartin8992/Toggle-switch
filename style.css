@@ -38,3 +38,7 @@ body {
 #toggle:checked + .switch::before {
     transform: translateX(159px);
 }
+#toggle:focus-visible + .switch {
+    outline: 1px solid blue;
+    outline-offset: 1px;
+}
